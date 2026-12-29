@@ -28,7 +28,8 @@ T(t) = T_eq + A · exp(-t / tau)
 ## 用法 / Usage
 
 ```bash
-pip install heatclock        # or run from source: PYTHONPATH=src python -m heatclock.cli
+pip install git+https://github.com/Likjjau/heatclock.git
+# or run from source: PYTHONPATH=src python -m heatclock.cli
 
 heatclock analyze game.csv
 heatclock analyze game.csv --threshold 44 --what-if 0.85 --what-if 0.7
